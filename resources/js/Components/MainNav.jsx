@@ -5,6 +5,7 @@ export default function MainNav() {
             <Link href="/">Home</Link>
             <Link href="/about">About</Link>
             <Link href="/news">News</Link>
+            <Link href="/contact">Contact</Link>
         </nav>
     );
 }
